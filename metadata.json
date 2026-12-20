@@ -1,0 +1,6 @@
+{
+  "name": "DropbazarBD API Server",
+  "description": "Production-ready Node.js and Express proxy server for the DropbazarBD Partner API v1 with signed webhook handling, rate-limit protection, and GitHub deployment configs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
